@@ -1285,3 +1285,4 @@ Restoring streak 3 for 0 days ago
 [2026-12-20T15:30:54Z] Streak update #1: chore(deps): bump library versions
 [2026-12-20T15:30:55Z] Streak update #2: docs: update architecture diagrams and workflow docs
 [2026-12-20T15:30:55Z] Streak update #3: perf(db): optimize relational queries and joins
+[2026-12-20T15:30:55Z] Streak update #4: docs: clarify API endpoint parameter descriptions
