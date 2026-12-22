@@ -1294,3 +1294,4 @@ Restoring streak 3 for 0 days ago
 [2026-12-22T17:22:01Z] Streak update #2: perf: improve rendering performance for large lists
 [2026-12-22T17:22:02Z] Streak update #3: style: format code according to prettier guidelines
 [2026-12-22T17:22:02Z] Streak update #4: fix(auth): handle expired token error gracefully
+[2026-12-22T17:22:02Z] Streak update #5: docs: update setup instructions in README.md
