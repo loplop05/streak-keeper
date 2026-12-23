@@ -1296,3 +1296,4 @@ Restoring streak 3 for 0 days ago
 [2026-12-22T17:22:02Z] Streak update #4: fix(auth): handle expired token error gracefully
 [2026-12-22T17:22:02Z] Streak update #5: docs: update setup instructions in README.md
 [2026-12-23T16:58:59Z] Streak update #1: style: enforce uniform spacing in stylesheets
+[2026-12-23T16:58:59Z] Streak update #2: feat(auth): add rate limiting for sensitive routes
