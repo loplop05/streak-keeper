@@ -1302,3 +1302,4 @@ Restoring streak 3 for 0 days ago
 [2026-12-24T16:58:56Z] Streak update #1: feat(auth): add rate limiting for sensitive routes
 [2026-12-24T16:58:56Z] Streak update #2: fix(ui): responsive layout adjustments for navbar
 [2026-12-24T16:58:56Z] Streak update #3: feat(components): add modal confirmation dialog
+[2026-12-24T16:58:56Z] Streak update #4: ci: update workflow triggers
