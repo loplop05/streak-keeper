@@ -1318,3 +1318,4 @@ Restoring streak 3 for 0 days ago
 [2026-12-27T16:45:57Z] Streak update #4: docs: clarify API endpoint parameter descriptions
 [2026-12-28T20:34:36Z] Streak update #1: fix(ui): responsive layout adjustments for navbar
 [2026-12-28T20:34:36Z] Streak update #2: fix(auth): handle expired token error gracefully
+[2026-12-28T20:34:36Z] Streak update #3: feat(auth): add rate limiting for sensitive routes
