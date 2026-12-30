@@ -1331,3 +1331,4 @@ Restoring streak 3 for 0 days ago
 [2026-12-30T20:47:39Z] Streak update #2: refactor(hooks): decouple reactive event listeners
 [2026-12-30T20:47:39Z] Streak update #3: test(api): add integration test suite
 [2026-12-30T20:47:39Z] Streak update #4: test(e2e): add end-to-end smoke test suite
+[2026-12-30T20:47:39Z] Streak update #5: fix(cache): invalidate stale memory cache on logout
